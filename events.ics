@@ -522,6 +522,16 @@ LOCATION:7400 ABERCORN ST STE 704, SAVANNAH, GA 31406, USA, , Savannah/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004469/
 END:VEVENT
 BEGIN:VEVENT
+UID:df7f33ef-4f70-42c2-b5ca-783dfaff4b4f
+DTSTAMP:20261219T150000
+DTSTART;TZID=America/Kentucky/Monticello:20261219T150000
+DTEND;TZID=America/Kentucky/Monticello:20261219T190000
+SUMMARY:TCG Challenge @ PRIME TIME GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008068/">League Challenge @ PRIME TIME GAMING</a>
+LOCATION:3076 RIVERSIDE DR, MACON, GA 31210, US, , Macon/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008068/
+END:VEVENT
+BEGIN:VEVENT
 UID:376196d3-6f4c-41f0-808c-d6b485a535c3
 DTSTAMP:20261220T120000
 DTSTART;TZID=America/Kentucky/Monticello:20261220T120000
@@ -832,6 +842,16 @@ LOCATION:800 N MAIN ST SUITE 210, ALPHARETTA, GA 30009, USA, , Alpharetta/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001003/
 END:VEVENT
 BEGIN:VEVENT
+UID:114dd63b-6e96-421b-abee-068be7238519
+DTSTAMP:20270116T150000
+DTSTART;TZID=America/Kentucky/Monticello:20270116T150000
+DTEND;TZID=America/Kentucky/Monticello:20270116T190000
+SUMMARY:TCG Challenge @ PRIME TIME GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003711/">League Challenge @ PRIME TIME GAMING</a>
+LOCATION:3076 RIVERSIDE DR, MACON, GA 31210, US, , Macon/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003711/
+END:VEVENT
+BEGIN:VEVENT
 UID:6622f8bc-8d95-48f2-991a-0041dac381a3
 DTSTAMP:20270116T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270116T130000
@@ -1022,6 +1042,16 @@ LOCATION:783 S MAIN ST UNIT 6, CLEVELAND, GA 30528, USA, , Cleveland/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002879/
 END:VEVENT
 BEGIN:VEVENT
+UID:58f676b2-caa8-446c-bff0-8c3a82e076a0
+DTSTAMP:20270206T150000
+DTSTART;TZID=America/Kentucky/Monticello:20270206T150000
+DTEND;TZID=America/Kentucky/Monticello:20270206T190000
+SUMMARY:TCG Challenge @ PRIME TIME GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003096/">League Challenge @ PRIME TIME GAMING</a>
+LOCATION:3076 RIVERSIDE DR, MACON, GA 31210, US, , Macon/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003096/
+END:VEVENT
+BEGIN:VEVENT
 UID:ae4f7fe2-8ce3-460f-b1be-d50a7a24036b
 DTSTAMP:20270206T170000
 DTSTART;TZID=America/Kentucky/Monticello:20270206T170000
@@ -1180,6 +1210,16 @@ SUMMARY:TCG Cup @ TCF GAMING ARENA
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002804/">League Cup @ TCF GAMING ARENA</a>
 LOCATION:561 JONESBORO RD, MCDONOUGH, GA 30253, USA, , Henry County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002804/
+END:VEVENT
+BEGIN:VEVENT
+UID:de0d240d-1337-476a-a5e5-8e3776316e98
+DTSTAMP:20270220T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270220T130000
+DTEND;TZID=America/Kentucky/Monticello:20270220T170000
+SUMMARY:TCG Cup @ PRIME TIME GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003097/">League Cup @ PRIME TIME GAMING</a>
+LOCATION:3076 RIVERSIDE DR, MACON, GA 31210, US, , Macon/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-003097/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8cac21-dc14-41ba-bcbe-a574dd5199d7

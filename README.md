@@ -5,7 +5,7 @@ Interactive map of Pokémon play events in Georgia — companion to the
 the domain in [CNAME](CNAME), served by GitHub Pages from this repo.
 
 The map plots upcoming TCG / VGC / Pokémon GO events as colored pins
-(blue / red / green), with per-game and per-tier filters, a day/month
+(blue / red / green), with per-game and per-tier filters, a day/month/custom-range
 view switcher, and a "home base" address marker.
 
 ## How the data flows
@@ -40,7 +40,7 @@ pokedata.ovh ICS feed          Georgia Play! Google Calendars (public ICS)
   each matched event's `SUMMARY`. Locations, times, descriptions, and
   URLs stay pokedata's, so geocoding and filters are unaffected.
 
-## Day and month views
+## Day, month and custom views
 
 The switcher above the date picker toggles what the map shows:
 
@@ -51,16 +51,23 @@ The switcher above the date picker toggles what the map shows:
   events matching the active filters, e.g. "October 2026 (23)"; the
   arrows step between months and grey out at either end. "This Month"
   jumps back to the current month.
+- **Custom** — every event between a start and an end date, inclusive.
+  It opens on the period you were just viewing (seven days from the
+  picked day, or the whole selected month) and keeps whatever range you
+  set after that. Moving one end past the other drags the other end
+  along, so the range is never inverted. "Next 7 Days" resets it to the
+  week starting today.
 
-The chosen view is remembered in `localStorage`, and switching between
-the two keeps you in the same month.
+The chosen view is remembered in `localStorage` (a custom range itself
+is not — it starts fresh each visit), and switching between views keeps
+you on the same stretch of the calendar.
 
-In both views, events sharing a venue collapse into one pin whose popup
+In every view, events sharing a venue collapse into one pin whose popup
 lists them in start-time order — a month at a busy store is one pin, not
 a stack. Such a pin keeps its game color when every event there is the
 same game, and turns violet when a venue mixes games.
 
-Month view may need to geocode many venues on a first visit; because
+Month and custom views may need to geocode many venues on a first visit; because
 Nominatim is rate-limited to roughly one lookup per second, the map
 keeps showing the previous pins and a "Locating N venues…" banner until
 they all resolve. After that the addresses are cached, so switching

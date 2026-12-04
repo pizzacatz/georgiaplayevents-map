@@ -113,6 +113,7 @@
             <div class="flex items-center gap-1 w-full bg-gray-800 border border-gray-600 rounded-lg p-1" role="group" aria-label="View mode">
                 <button id="viewDayBtn" type="button" aria-pressed="true" class="flex-1 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer">Day</button>
                 <button id="viewMonthBtn" type="button" aria-pressed="false" class="flex-1 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer">Month</button>
+                <button id="viewRangeBtn" type="button" aria-pressed="false" class="flex-1 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer">Custom</button>
             </div>
 
             <div class="flex items-center gap-2 w-full justify-between relative">
@@ -139,6 +140,12 @@
                     <button id="nextMonthBtn" class="p-2.5 bg-gray-800 hover:bg-gray-700 border border-gray-600 md:border-none rounded-lg transition-colors shrink-0 disabled:opacity-40 disabled:hover:bg-gray-800 disabled:cursor-default" title="Next Month">
                         <i data-lucide="chevron-right" class="w-5 h-5"></i>
                     </button>
+                </div>
+
+                <div id="rangeControls" class="hidden flex items-center gap-1 flex-1 min-w-0">
+                    <input type="date" id="rangeStartPicker" class="block w-full flex-1 min-w-0 bg-gray-800 border border-gray-600 rounded-lg px-1 py-2.5 text-xs focus:outline-none focus:border-blue-500 text-white text-center appearance-none" style="min-height: 42px;" aria-label="Range start date" />
+                    <span class="text-gray-400 text-xs shrink-0">to</span>
+                    <input type="date" id="rangeEndPicker" class="block w-full flex-1 min-w-0 bg-gray-800 border border-gray-600 rounded-lg px-1 py-2.5 text-xs focus:outline-none focus:border-blue-500 text-white text-center appearance-none" style="min-height: 42px;" aria-label="Range end date" />
                 </div>
 
                 <button id="mobileMenuToggle" class="p-2.5 md:hidden bg-blue-600 hover:bg-blue-500 rounded-lg text-white transition-colors shadow-lg shrink-0 border border-blue-500">
@@ -198,6 +205,22 @@
         function lastDayOfMonth(key) {
             const parts = key.split('-');
             return toDateStr(new Date(parseInt(parts[0], 10), parseInt(parts[1], 10), 0));
+        }
+        // Dates are plain "YYYY-MM-DD" strings, which also sort and compare as strings.
+        function parseDateStr(s) {
+            const parts = s.split('-');
+            return new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+        }
+        function addDays(s, delta) {
+            const d = parseDateStr(s);
+            d.setDate(d.getDate() + delta);
+            return toDateStr(d);
+        }
+        function daysBetween(a, b) {
+            return Math.round((parseDateStr(b) - parseDateStr(a)) / 86400000);
+        }
+        function dateLabel(s) {
+            return parseDateStr(s).toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' });
         }
         function escapeHtml(s) {
             return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -900,11 +923,18 @@
 
         // 6. Rendering
         //
-        // Day view pins one date; month view pins a whole "YYYY-MM". Both share
+        // Day view pins one date; month view pins a whole "YYYY-MM"; custom view
+        // pins an inclusive start..end range of dates. All three share
         // the same path, so events sharing a venue always collapse into a single
         // pin with a list popup instead of stacking invisibly on top of each other.
-        let viewMode = localStorage.getItem('pref_viewMode') === 'month' ? 'month' : 'day';
+        const VIEW_MODES = ['day', 'month', 'range'];
+        let viewMode = VIEW_MODES.indexOf(localStorage.getItem('pref_viewMode')) !== -1 ? localStorage.getItem('pref_viewMode') : 'day';
         let selectedMonth = getLocalMonthString();
+        // Inclusive; defaults to the coming week until the user picks their own.
+        const DEFAULT_RANGE_DAYS = 7;
+        let rangeStart = getLocalDateString();
+        let rangeEnd = addDays(rangeStart, DEFAULT_RANGE_DAYS - 1);
+        let rangeTouched = false;
         let renderToken = 0;
 
         function popupForVenue(events) {
@@ -964,9 +994,13 @@
             const isMonth = viewMode === 'month';
             const selDate = document.getElementById('datePicker').value;
             const selMonth = selectedMonth;
+            const isRange = viewMode === 'range';
+            const selStart = rangeStart;
+            const selEnd = rangeEnd;
 
             const matches = visibleEvents()
-                .filter(info => isMonth ? info.month === selMonth : info.dateStr === selDate)
+                .filter(info => isRange ? (info.dateStr >= selStart && info.dateStr <= selEnd)
+                    : isMonth ? info.month === selMonth : info.dateStr === selDate)
                 .sort((a, b) => a.start - b.start);
 
             // Geocoding is rate-limited, so warn instead of leaving the map frozen
@@ -1017,12 +1051,14 @@
 
             if (count === 0) {
                 alertTitle.classList.remove('hidden');
-                alertTitle.textContent = isMonth ? ('No events in ' + monthLabel(selMonth) + '.') : 'No events today.';
-                const next = findNextDate(isMonth ? lastDayOfMonth(selMonth) : selDate);
+                alertTitle.textContent = isRange
+                    ? (selStart === selEnd ? 'No events on ' + dateLabel(selStart) + '.' : 'No events from ' + dateLabel(selStart) + ' to ' + dateLabel(selEnd) + '.')
+                    : isMonth ? ('No events in ' + monthLabel(selMonth) + '.') : 'No events today.';
+                const next = findNextDate(isRange ? selEnd : isMonth ? lastDayOfMonth(selMonth) : selDate);
                 if (next) {
                     alertPrefix.textContent = "Next event is on ";
                     nextLink.style.display = "inline";
-                    nextLink.textContent = isMonth ? monthLabel(next.slice(0, 7)) : next;
+                    nextLink.textContent = isRange ? dateLabel(next) : isMonth ? monthLabel(next.slice(0, 7)) : next;
                     nextLink.setAttribute('data-date', next);
                 } else {
                     alertPrefix.textContent = "There are no planned events at this time.";
@@ -1034,7 +1070,7 @@
             }
         }
 
-        // 7. Day / Month view switching
+        // 7. Day / Month / Custom view switching
         //
         // The month dropdown spans every month the feed covers (plus the current
         // one), labelled with how many events survive the active filters, so the
@@ -1097,30 +1133,58 @@
             btn.classList.toggle('hover:text-white', !active);
         }
 
+        function setRange(start, end) {
+            rangeStart = start;
+            rangeEnd = end < start ? start : end;
+            document.getElementById('rangeStartPicker').value = rangeStart;
+            document.getElementById('rangeEndPicker').value = rangeEnd;
+        }
+
         function updateViewModeUI() {
             const isMonth = viewMode === 'month';
-            document.getElementById('dayControls').classList.toggle('hidden', isMonth);
+            const isRange = viewMode === 'range';
+            document.getElementById('dayControls').classList.toggle('hidden', viewMode !== 'day');
             document.getElementById('monthControls').classList.toggle('hidden', !isMonth);
-            setSegmentState(document.getElementById('viewDayBtn'), !isMonth);
+            document.getElementById('rangeControls').classList.toggle('hidden', !isRange);
+            setSegmentState(document.getElementById('viewDayBtn'), viewMode === 'day');
             setSegmentState(document.getElementById('viewMonthBtn'), isMonth);
+            setSegmentState(document.getElementById('viewRangeBtn'), isRange);
 
-            document.getElementById('rangeLabelMobile').textContent = isMonth ? 'Select Month' : 'Select Date';
-            document.getElementById('rangeLabelDesktop').textContent = isMonth ? 'Select Month' : 'Select Date';
-            document.getElementById('todayBtnMobile').textContent = isMonth ? 'This Month' : 'Today';
-            document.getElementById('todayBtnDesktop').textContent = isMonth ? 'This Month' : 'Today';
+            const label = isRange ? 'Select Date Range' : isMonth ? 'Select Month' : 'Select Date';
+            const reset = isRange ? 'Next ' + DEFAULT_RANGE_DAYS + ' Days' : isMonth ? 'This Month' : 'Today';
+            document.getElementById('rangeLabelMobile').textContent = label;
+            document.getElementById('rangeLabelDesktop').textContent = label;
+            document.getElementById('todayBtnMobile').textContent = reset;
+            document.getElementById('todayBtnDesktop').textContent = reset;
         }
 
         function setViewMode(mode) {
-            viewMode = mode === 'month' ? 'month' : 'day';
+            const previous = viewMode;
+            viewMode = VIEW_MODES.indexOf(mode) !== -1 ? mode : 'day';
             localStorage.setItem('pref_viewMode', viewMode);
 
+            // Carry the visible period across so switching never jumps.
             const datePicker = document.getElementById('datePicker');
+            const today = getLocalDateString();
             if (viewMode === 'month') {
-                // Carry the day picker's month across so switching never jumps.
-                selectedMonth = (datePicker.value || getLocalDateString()).slice(0, 7);
+                selectedMonth = (previous === 'range' ? rangeStart : (datePicker.value || today)).slice(0, 7);
                 buildMonthOptions();
+            } else if (viewMode === 'range') {
+                // A range the user picked survives a trip through the other views;
+                // until then it follows whatever they were just looking at.
+                if (!rangeTouched) {
+                    if (previous === 'month') {
+                        setRange(selectedMonth + '-01', lastDayOfMonth(selectedMonth));
+                    } else {
+                        const start = datePicker.value || today;
+                        setRange(start, addDays(start, DEFAULT_RANGE_DAYS - 1));
+                    }
+                }
+            } else if (previous === 'range') {
+                if (!datePicker.value || datePicker.value < rangeStart || datePicker.value > rangeEnd) {
+                    datePicker.value = today >= rangeStart && today <= rangeEnd ? today : rangeStart;
+                }
             } else if (datePicker.value.slice(0, 7) !== selectedMonth) {
-                const today = getLocalDateString();
                 datePicker.value = today.slice(0, 7) === selectedMonth ? today : selectedMonth + '-01';
             }
 
@@ -1128,8 +1192,26 @@
             renderEvents();
         }
 
+        // Editing either end keeps the range valid by dragging the other end
+        // along; a cleared field snaps back rather than leaving half a range.
+        function onRangeInput(changed) {
+            const start = document.getElementById('rangeStartPicker').value;
+            const end = document.getElementById('rangeEndPicker').value;
+            if (!start || !end) { setRange(rangeStart, rangeEnd); return; }
+            rangeTouched = true;
+            if (end < start) {
+                if (changed === 'start') setRange(start, start); else setRange(end, end);
+            } else {
+                setRange(start, end);
+            }
+            renderEvents();
+        }
+
         document.getElementById('viewDayBtn').addEventListener('click', () => setViewMode('day'));
         document.getElementById('viewMonthBtn').addEventListener('click', () => setViewMode('month'));
+        document.getElementById('viewRangeBtn').addEventListener('click', () => setViewMode('range'));
+        document.getElementById('rangeStartPicker').addEventListener('change', () => onRangeInput('start'));
+        document.getElementById('rangeEndPicker').addEventListener('change', () => onRangeInput('end'));
         document.getElementById('monthPicker').addEventListener('change', function() { setSelectedMonth(this.value); });
         document.getElementById('prevMonthBtn').addEventListener('click', () => stepMonth(-1));
         document.getElementById('nextMonthBtn').addEventListener('click', () => stepMonth(1));
@@ -1139,6 +1221,9 @@
             if (viewMode === 'month') {
                 selectedMonth = getLocalMonthString();
                 buildMonthOptions();
+            } else if (viewMode === 'range') {
+                rangeTouched = false;
+                setRange(getLocalDateString(), addDays(getLocalDateString(), DEFAULT_RANGE_DAYS - 1));
             } else {
                 document.getElementById('datePicker').value = getLocalDateString();
             }
@@ -1161,6 +1246,11 @@
             if (d) {
                 if (viewMode === 'month') {
                     setSelectedMonth(d.slice(0, 7));
+                } else if (viewMode === 'range') {
+                    // Slide the window forward to the next event, keeping its length.
+                    rangeTouched = true;
+                    setRange(d, addDays(d, daysBetween(rangeStart, rangeEnd)));
+                    renderEvents();
                 } else {
                     document.getElementById('datePicker').value = d;
                     renderEvents();
@@ -1171,6 +1261,7 @@
             }
         });
 
+        setRange(rangeStart, rangeEnd);
         updateViewModeUI();
         buildMonthOptions();
 

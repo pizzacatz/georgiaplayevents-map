@@ -2,26 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:485463dd-76fe-4461-8bfe-d6ce40e389be
-DTSTAMP:20261203T183000
-DTSTART;TZID=America/Kentucky/Monticello:20261203T183000
-DTEND;TZID=America/Kentucky/Monticello:20261203T223000
-SUMMARY:TCG Challenge @ CARDS HQ
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004468/">League Challenge @ CARDS HQ</a>
-LOCATION:3101 COBB PKWY SE SUITE 100, ATLANTA, GA 30339, USA, , Atlanta/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004468/
-END:VEVENT
-BEGIN:VEVENT
-UID:72ad6434-59cb-4a4f-819e-1c5a883ce6ed
-DTSTAMP:20261203T183000
-DTSTART;TZID=America/Kentucky/Monticello:20261203T183000
-DTEND;TZID=America/Kentucky/Monticello:20261203T223000
-SUMMARY:TCG Challenge @ THE COOL PLACE
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005974/">League Challenge @ THE COOL PLACE</a>
-LOCATION:7830 VETERANS PKWY SUITE E, COLUMBUS, GA 31909, US, , Columbus/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005974/
-END:VEVENT
-BEGIN:VEVENT
 UID:99d25af7-cbbf-4800-96d8-4ad3d46e751a
 DTSTAMP:20261204T190000
 DTSTART;TZID=America/Kentucky/Monticello:20261204T190000
@@ -942,16 +922,6 @@ LOCATION:3650 SATELLITE BLVD, DULUTH, GA 30096, US, , Duluth/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003439/
 END:VEVENT
 BEGIN:VEVENT
-UID:7b2c8304-e258-468d-946e-c12956ff98cf
-DTSTAMP:20270123T130000
-DTSTART;TZID=America/Kentucky/Monticello:20270123T130000
-DTEND;TZID=America/Kentucky/Monticello:20270123T170000
-SUMMARY:TCG Cup @ OLYMPUS CARDS AND GAMES
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003156/">League Cup @ OLYMPUS CARDS AND GAMES</a>
-LOCATION:451 W BANKHEAD HWY #119, VILLA RICA, GA 30180, USA, , Villa Rica/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003156/
-END:VEVENT
-BEGIN:VEVENT
 UID:a12df3ff-8181-4e29-b0a3-4345683ae5a2
 DTSTAMP:20270123T140000
 DTSTART;TZID=America/Kentucky/Monticello:20270123T140000
@@ -1410,6 +1380,16 @@ SUMMARY:TCG Challenge @ MEEPLE MADNESS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001749/">League Challenge @ MEEPLE MADNESS</a>
 LOCATION:7400 SPOUT SPRINGS RD STE 205, FLOWERY BRANCH, GA 30542, US, , Braselton/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001749/
+END:VEVENT
+BEGIN:VEVENT
+UID:7b2c8304-e258-468d-946e-c12956ff98cf
+DTSTAMP:20270227T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270227T130000
+DTEND;TZID=America/Kentucky/Monticello:20270227T170000
+SUMMARY:TCG Cup @ OLYMPUS CARDS AND GAMES
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003156/">League Cup @ OLYMPUS CARDS AND GAMES</a>
+LOCATION:451 W BANKHEAD HWY #119, VILLA RICA, GA 30180, USA, , Villa Rica/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003156/
 END:VEVENT
 BEGIN:VEVENT
 UID:87b324bb-bb03-4482-84b1-aec361357530

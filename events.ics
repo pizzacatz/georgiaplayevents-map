@@ -2,56 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:2f6cacdb-1e3d-4d4a-888d-18060fec9de8
-DTSTAMP:20261205T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261205T120000
-DTEND;TZID=America/Kentucky/Monticello:20261205T160000
-SUMMARY:TCG Challenge @ EXPRESS TCG HARLEM
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012587/">League Challenge @ EXPRESS TCG HARLEM</a>
-LOCATION:710 POINT BLUFF PARKWAY STE 1, HARLEM, GA 30814, USA, , Columbia County/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-012587/
-END:VEVENT
-BEGIN:VEVENT
-UID:34688299-92d4-48a3-968e-00d044d9cdde
-DTSTAMP:20261205T130000
-DTSTART;TZID=America/Kentucky/Monticello:20261205T130000
-DTEND;TZID=America/Kentucky/Monticello:20261205T170000
-SUMMARY:VGC Challenge @ THE WASTELAND GAMING
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005049/">League Challenge @ THE WASTELAND GAMING</a>
-LOCATION:3650 SATELLITE BLVD B, DULUTH, GA 30096, USA, , Duluth/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005049/
-END:VEVENT
-BEGIN:VEVENT
-UID:8e4c3880-62fa-49ab-9f63-aaf21f3986dd
-DTSTAMP:20261205T130000
-DTSTART;TZID=America/Kentucky/Monticello:20261205T130000
-DTEND;TZID=America/Kentucky/Monticello:20261205T170000
-SUMMARY:TCG Challenge @ CARDSHARKS
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003668/">League Challenge @ CARDSHARKS</a>
-LOCATION:277 GA-74 #213, PEACHTREE CITY, GA 30269, USA, , Peachtree City/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003668/
-END:VEVENT
-BEGIN:VEVENT
-UID:bb4e8d93-a864-4b1e-8ce6-8db13b387065
-DTSTAMP:20261205T140000
-DTSTART;TZID=America/Kentucky/Monticello:20261205T140000
-DTEND;TZID=America/Kentucky/Monticello:20261205T180000
-SUMMARY:TCG Challenge @ COOL STUFF GAMES AUGUSTA
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002796/">League Challenge @ COOL STUFF GAMES AUGUSTA</a>
-LOCATION:3435 WRIGHTSBORO RD #1102, AUGUSTA, GA 30909, USA, , Augusta/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002796/
-END:VEVENT
-BEGIN:VEVENT
-UID:ca9e3e54-308e-477a-a0a1-36c9af1d74a2
-DTSTAMP:20261205T140000
-DTSTART;TZID=America/Kentucky/Monticello:20261205T140000
-DTEND;TZID=America/Kentucky/Monticello:20261205T180000
-SUMMARY:TCG Challenge @ ROSE CITY TABLETOP
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005546/">League Challenge @ ROSE CITY TABLETOP</a>
-LOCATION:1210 E JACKSON ST STE E, THOMASVILLE, GA 31792, USA, , Thomasville/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005546/
-END:VEVENT
-BEGIN:VEVENT
 UID:22004cc4-490c-4591-ba4a-52de954f1a2c
 DTSTAMP:20261206T130000
 DTSTART;TZID=America/Kentucky/Monticello:20261206T130000
@@ -296,7 +246,7 @@ UID:ddb5604f-0ec4-430d-a227-4abd2e920aec
 DTSTAMP:20261213T130000
 DTSTART;TZID=America/Kentucky/Monticello:20261213T130000
 DTEND;TZID=America/Kentucky/Monticello:20261213T170000
-SUMMARY:VGC League Challenge December
+SUMMARY:VGC Challenge @ CARDBOARD CASTLE GAMES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-014838/">League Challenge @ CARDBOARD CASTLE GAMES</a>
 LOCATION:3836 WASHINGTON RD #9, AUGUSTA, GA 30907, USA, , Columbia County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-014838/
@@ -330,6 +280,16 @@ SUMMARY:TCG Challenge @ TITAN GAMES & COMICS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-011776/">League Challenge @ TITAN GAMES & COMICS</a>
 LOCATION:2512 COBB PKWY SE, SMYRNA, GA 30080, US, , Smyrna/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-011776/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3efb960-7f8f-4d1f-8609-87530a1bc106
+DTSTAMP:20261214T183000
+DTSTART;TZID=America/Kentucky/Monticello:20261214T183000
+DTEND;TZID=America/Kentucky/Monticello:20261214T223000
+SUMMARY:TCG Challenge @ SUPER GAMES\, INC.
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015306/">League Challenge @ SUPER GAMES, INC.</a>
+LOCATION:13093 GA-9, MILTON, GA 30004, US, , Milton/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015306/
 END:VEVENT
 BEGIN:VEVENT
 UID:012ebafc-5ae9-43fe-8b3d-57feec30f173
@@ -536,7 +496,7 @@ UID:02c509d7-e2a4-4bb9-bcee-6abae01b63bc
 DTSTAMP:20261226T123000
 DTSTART;TZID=America/Kentucky/Monticello:20261226T123000
 DTEND;TZID=America/Kentucky/Monticello:20261226T163000
-SUMMARY:CBA League Cup Q2 2026-2027
+SUMMARY:TCG Cup @ CARDBOARDS ANONYMOUS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-014971/">League Cup @ CARDBOARDS ANONYMOUS</a>
 LOCATION:6035 PEACHTREE RD STE C205, ATLANTA, GA 30360, USA, , Doraville/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-014971/
@@ -626,7 +586,7 @@ UID:28ccc177-82ce-4652-9bb2-3ddce05b6e29
 DTSTAMP:20270103T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270103T130000
 DTEND;TZID=America/Kentucky/Monticello:20270103T170000
-SUMMARY:VGC League Challenge January
+SUMMARY:VGC Challenge @ CARDBOARD CASTLE GAMES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005309/">League Challenge @ CARDBOARD CASTLE GAMES</a>
 LOCATION:3836 WASHINGTON RD #9, AUGUSTA, GA 30907, USA, , Columbia County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005309/
@@ -1262,6 +1222,16 @@ LOCATION:2601 DAWSON RD D23, ALBANY, GA 31707, USA, , Albany/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-001819/
 END:VEVENT
 BEGIN:VEVENT
+UID:582a54c0-ec11-42d8-b4b2-8bad120403d9
+DTSTAMP:20270213T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270213T140000
+DTEND;TZID=America/Kentucky/Monticello:20270213T180000
+SUMMARY:TCG Cup @ DABBERS GAMING CAFE SANDY SPRINGS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004260/">League Cup @ DABBERS GAMING CAFE SANDY SPRINGS</a>
+LOCATION:8610 ROSWELL RD NE #900, SANDY SPRINGS, GA 30350, USA, , Sandy Springs/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004260/
+END:VEVENT
+BEGIN:VEVENT
 UID:83b0839b-a5f0-41e3-8dba-5a97b985a9b9
 DTSTAMP:20270213T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270213T130000
@@ -1296,7 +1266,7 @@ UID:035e9fef-c998-45b6-ae73-af146e587404
 DTSTAMP:20270214T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270214T130000
 DTEND;TZID=America/Kentucky/Monticello:20270214T170000
-SUMMARY:VGC League Challenge February
+SUMMARY:VGC Challenge @ CARDBOARD CASTLE GAMES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004219/">League Challenge @ CARDBOARD CASTLE GAMES</a>
 LOCATION:3836 WASHINGTON RD #9, AUGUSTA, GA 30907, USA, , Columbia County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004219/
@@ -1350,6 +1320,16 @@ SUMMARY:TCG Cup @ LAKE HARTWELL COLLECTIBLES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002376/">League Cup @ LAKE HARTWELL COLLECTIBLES</a>
 LOCATION:150 W FRANKLIN ST, HARTWELL, GA 30643, US, , Hartwell/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002376/
+END:VEVENT
+BEGIN:VEVENT
+UID:585d36bc-ba2a-4727-a245-ffe7744f153e
+DTSTAMP:20270220T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270220T140000
+DTEND;TZID=America/Kentucky/Monticello:20270220T180000
+SUMMARY:TCG Cup @ DABBERS GAMING CAFE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004259/">League Cup @ DABBERS GAMING CAFE</a>
+LOCATION:4935 JIMMY CARTER BLVD #200, NORCROSS, GA 30093, USA, , Gwinnett County/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004259/
 END:VEVENT
 BEGIN:VEVENT
 UID:9359057d-0660-4598-8177-7aa0ddefb073

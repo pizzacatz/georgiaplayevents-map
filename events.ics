@@ -52,6 +52,16 @@ LOCATION:2421 MALCOM BRIDGE RD STE 510, BOGART, GA 30622, USA, , Oconee County/U
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004083/
 END:VEVENT
 BEGIN:VEVENT
+UID:842cc1cc-ab53-4763-b86f-8237d66f9f7e
+DTSTAMP:20261212T143000
+DTSTART;TZID=America/Kentucky/Monticello:20261212T143000
+DTEND;TZID=America/Kentucky/Monticello:20261212T183000
+SUMMARY:TCG Challenge @ HOBBYTOWN USA
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-017888/">League Challenge @ HOBBYTOWN USA</a>
+LOCATION:840 ERNEST W BARRETT PKWY NW SUITE 650, KENNESAW, GA 30144, US, , Kennesaw/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-017888/
+END:VEVENT
+BEGIN:VEVENT
 UID:ad880952-317a-4897-8325-50d24e7a7bc0
 DTSTAMP:20261212T140000
 DTSTART;TZID=America/Kentucky/Monticello:20261212T140000
@@ -706,7 +716,7 @@ UID:7a496f41-c0ea-4905-82b9-cbe2ba4645ab
 DTSTAMP:20270109T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270109T130000
 DTEND;TZID=America/Kentucky/Monticello:20270109T170000
-SUMMARY:Cardsharks League Challenge-Jan
+SUMMARY:TCG Challenge @ CARDSHARKS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006055/">League Challenge @ CARDSHARKS</a>
 LOCATION:277 GA-74 #213, PEACHTREE CITY, GA 30269, USA, , Peachtree City/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006055/

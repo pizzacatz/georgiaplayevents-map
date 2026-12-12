@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:de7acc1e-84cd-4178-89c7-5d3163128cb6
-DTSTAMP:20261209T190000
-DTSTART;TZID=America/Kentucky/Monticello:20261209T190000
-DTEND;TZID=America/Kentucky/Monticello:20261209T230000
-SUMMARY:TCG Challenge @ TEAM NET
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004068/">League Challenge @ TEAM NET</a>
-LOCATION:2250 LAKE HARBIN RD #108, MORROW, GA 30260, USA, , Woodstone/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004068/
-END:VEVENT
-BEGIN:VEVENT
 UID:940b5f3b-39e3-467c-ba45-ca9cc9f207ed
 DTSTAMP:20261210T183000
 DTSTART;TZID=America/Kentucky/Monticello:20261210T183000
@@ -536,7 +526,7 @@ UID:58bcf87a-a056-4498-bf01-f26f058f55d9
 DTSTAMP:20261227T130000
 DTSTART;TZID=America/Kentucky/Monticello:20261227T130000
 DTEND;TZID=America/Kentucky/Monticello:20261227T170000
-SUMMARY:MINTED TCG Mulberry League Challenge December 2026
+SUMMARY:TCG Challenge @ MINTED TCG - DACULA
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/">League Challenge @ MINTED TCG - DACULA</a>
 LOCATION:3685 BRASELTON HWY, DACULA, GA 30019, USA, , Dacula/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/
@@ -712,6 +702,16 @@ LOCATION:7400 ABERCORN ST STE 704, SAVANNAH, GA 31406, USA, , Savannah/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-002015/
 END:VEVENT
 BEGIN:VEVENT
+UID:7a496f41-c0ea-4905-82b9-cbe2ba4645ab
+DTSTAMP:20270109T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270109T130000
+DTEND;TZID=America/Kentucky/Monticello:20270109T170000
+SUMMARY:Cardsharks League Challenge-Jan
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006055/">League Challenge @ CARDSHARKS</a>
+LOCATION:277 GA-74 #213, PEACHTREE CITY, GA 30269, USA, , Peachtree City/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-006055/
+END:VEVENT
+BEGIN:VEVENT
 UID:80a56c66-6858-4687-93fb-e797b96a619b
 DTSTAMP:20270109T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270109T130000
@@ -830,6 +830,16 @@ SUMMARY:TCG Challenge @ THE RAVEN'S LOFT
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000489/">League Challenge @ THE RAVEN'S LOFT</a>
 LOCATION:507 N PATTERSON ST, VALDOSTA, GA 31601, USA, , Valdosta/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000489/
+END:VEVENT
+BEGIN:VEVENT
+UID:5292b82f-1e22-4a5a-acd4-4b7f911738fd
+DTSTAMP:20270110T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270110T130000
+DTEND;TZID=America/Kentucky/Monticello:20270110T170000
+SUMMARY:TCG Challenge @ MINTED TCG - DACULA
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005976/">League Challenge @ MINTED TCG - DACULA</a>
+LOCATION:3685 BRASELTON HWY, DACULA, GA 30019, USA, , Dacula/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005976/
 END:VEVENT
 BEGIN:VEVENT
 UID:85c2c64b-3494-4c41-978d-b13463776107

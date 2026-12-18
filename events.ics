@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:012ebafc-5ae9-43fe-8b3d-57feec30f173
-DTSTAMP:20261215T180000
-DTSTART;TZID=America/Kentucky/Monticello:20261215T180000
-DTEND;TZID=America/Kentucky/Monticello:20261215T220000
-SUMMARY:TCG Challenge @ LAKE HARTWELL COLLECTIBLES
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005961/">League Challenge @ LAKE HARTWELL COLLECTIBLES</a>
-LOCATION:150 W FRANKLIN ST, HARTWELL, GA 30643, US, , Hartwell/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005961/
-END:VEVENT
-BEGIN:VEVENT
 UID:0a81d490-7de7-484a-b17b-678fa83d2016
 DTSTAMP:20261216T183000
 DTSTART;TZID=America/Kentucky/Monticello:20261216T183000
@@ -380,6 +370,16 @@ SUMMARY:TCG Cup @ CARDBOARD CASTLE GAMES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005247/">League Cup @ CARDBOARD CASTLE GAMES</a>
 LOCATION:3836 WASHINGTON RD #9, AUGUSTA, GA 30907, USA, , Columbia County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005247/
+END:VEVENT
+BEGIN:VEVENT
+UID:9aae8b10-912f-40b6-a09f-a29e22e0f3cf
+DTSTAMP:20270102T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270102T140000
+DTEND;TZID=America/Kentucky/Monticello:20270102T180000
+SUMMARY:TCG Challenge @ ROSE CITY TABLETOP
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-007141/">League Challenge @ ROSE CITY TABLETOP</a>
+LOCATION:1210 E JACKSON ST STE E, THOMASVILLE, GA 31792, USA, , Thomasville/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-007141/
 END:VEVENT
 BEGIN:VEVENT
 UID:dbc95b99-573b-4ad5-8090-310a93791046

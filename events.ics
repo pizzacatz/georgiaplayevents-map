@@ -2,26 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:52f20c3f-5a7a-45cc-9c47-b8d684fc79d6
-DTSTAMP:20261217T180000
-DTSTART;TZID=America/Kentucky/Monticello:20261217T180000
-DTEND;TZID=America/Kentucky/Monticello:20261217T220000
-SUMMARY:TCG Challenge @ WOLCOW GAMING
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002963/">League Challenge @ WOLCOW GAMING</a>
-LOCATION:800 N MAIN ST SUITE 210, ALPHARETTA, GA 30009, USA, , Alpharetta/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-002963/
-END:VEVENT
-BEGIN:VEVENT
-UID:7fcb22ed-7ce0-4c5b-94a8-1f52535dd2cc
-DTSTAMP:20261217T183000
-DTSTART;TZID=America/Kentucky/Monticello:20261217T183000
-DTEND;TZID=America/Kentucky/Monticello:20261217T223000
-SUMMARY:TCG Challenge @ SILVERSHIELD GAMING
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004223/">League Challenge @ SILVERSHIELD GAMING</a>
-LOCATION:5780 C.H. JAMES PARKWAY #230, POWDER SPRINGS, GA 30127, USA, , Cobb County/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-004223/
-END:VEVENT
-BEGIN:VEVENT
 UID:499aeebd-7703-4421-a578-c8d4db38366e
 DTSTAMP:20261218T200000
 DTSTART;TZID=America/Kentucky/Monticello:20261218T200000
@@ -260,6 +240,16 @@ SUMMARY:TCG Challenge @ MINTED TCG - DACULA
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/">League Challenge @ MINTED TCG - DACULA</a>
 LOCATION:3685 BRASELTON HWY, DACULA, GA 30019, USA, , Dacula/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9315d3-8ff8-45d2-871f-28ae3e02fdc1
+DTSTAMP:20261227T120000
+DTSTART;TZID=America/Kentucky/Monticello:20261227T120000
+DTEND;TZID=America/Kentucky/Monticello:20261227T160000
+SUMMARY:TCG Challenge @ KRAVE CARDZ
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006176/">League Challenge @ KRAVE CARDZ</a>
+LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006176/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a19becb-14ce-46ff-8d0e-2ae1e8f847a8

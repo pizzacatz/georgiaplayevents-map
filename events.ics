@@ -2,66 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:376196d3-6f4c-41f0-808c-d6b485a535c3
-DTSTAMP:20261220T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T120000
-DTEND;TZID=America/Kentucky/Monticello:20261220T160000
-SUMMARY:VGC Challenge @ BATTLE AND BREW
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007379/">League Challenge @ BATTLE AND BREW</a>
-LOCATION:5920 ROSWELL RD A120, SANDY SPRINGS, GA 30328, USA, , Sandy Springs/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007379/
-END:VEVENT
-BEGIN:VEVENT
-UID:8065b9c4-23fd-42af-8a99-dee42137a89a
-DTSTAMP:20261220T130000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T130000
-DTEND;TZID=America/Kentucky/Monticello:20261220T170000
-SUMMARY:VGC Challenge @ SUPER GAMES\, INC.
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015990/">League Challenge @ SUPER GAMES, INC.</a>
-LOCATION:13093 GA-9, MILTON, GA 30004, US, , Milton/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-015990/
-END:VEVENT
-BEGIN:VEVENT
-UID:8d96a61b-59af-4051-a391-795ab83cc8c3
-DTSTAMP:20261220T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T120000
-DTEND;TZID=America/Kentucky/Monticello:20261220T160000
-SUMMARY:TCG Challenge @ SAVANNAH LION GAMES
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007548/">League Challenge @ SAVANNAH LION GAMES</a>
-LOCATION:1108 US-80 SUITE 300, POOLER, GA 31322, US, , Pooler/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007548/
-END:VEVENT
-BEGIN:VEVENT
-UID:b78d1383-3330-4f5c-ac0e-0409a2d4d713
-DTSTAMP:20261220T140000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T140000
-DTEND;TZID=America/Kentucky/Monticello:20261220T180000
-SUMMARY:TCG Challenge @ GUUBUU HOBBY
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003767/">League Challenge @ GUUBUU HOBBY</a>
-LOCATION:3334 STONE MOUNTAIN HWY SUITE E, SNELLVILLE, GA 30078, US, , Gwinnett County/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-003767/
-END:VEVENT
-BEGIN:VEVENT
-UID:d4d002d6-7356-48c5-9e83-4c4887a93917
-DTSTAMP:20261220T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T120000
-DTEND;TZID=America/Kentucky/Monticello:20261220T160000
-SUMMARY:TCG Challenge @ BATTLE AND BREW
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007377/">League Challenge @ BATTLE AND BREW</a>
-LOCATION:5920 ROSWELL RD A120, SANDY SPRINGS, GA 30328, USA, , Sandy Springs/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-007377/
-END:VEVENT
-BEGIN:VEVENT
-UID:ea5f0e59-0966-41fc-9542-b3b414139e15
-DTSTAMP:20261220T160000
-DTSTART;TZID=America/Kentucky/Monticello:20261220T160000
-DTEND;TZID=America/Kentucky/Monticello:20261220T200000
-SUMMARY:TCG Challenge @ VIDEO GAME TRADER LLC
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016287/">League Challenge @ VIDEO GAME TRADER LLC</a>
-LOCATION:1350 BUFORD HWY NE, BUFORD, GA 30518, USA, , Buford/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016287/
-END:VEVENT
-BEGIN:VEVENT
 UID:605d2ec6-c1d0-4a73-b93e-798bc0815a17
 DTSTAMP:20261221T190000
 DTSTART;TZID=America/Kentucky/Monticello:20261221T190000

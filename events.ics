@@ -2,16 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:76c2217a-afac-4f26-b1da-3a60a3737868
-DTSTAMP:20261223T190000
-DTSTART;TZID=America/Kentucky/Monticello:20261223T190000
-DTEND;TZID=America/Kentucky/Monticello:20261223T230000
-SUMMARY:TCG Challenge @ DABBERS GAMING CAFE
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005939/">League Challenge @ DABBERS GAMING CAFE</a>
-LOCATION:4935 JIMMY CARTER BLVD #200, NORCROSS, GA 30093, USA, , Gwinnett County/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-005939/
-END:VEVENT
-BEGIN:VEVENT
 UID:02c509d7-e2a4-4bb9-bcee-6abae01b63bc
 DTSTAMP:20261226T123000
 DTSTART;TZID=America/Kentucky/Monticello:20261226T123000

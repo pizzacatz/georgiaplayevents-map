@@ -402,6 +402,16 @@ LOCATION:2537 REDMOND CIR, ROME, GA 30165, USA, , Rome/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001167/
 END:VEVENT
 BEGIN:VEVENT
+UID:2cf0ae24-fca2-4e9e-ab62-6c92bf0839e9
+DTSTAMP:20270110T160000
+DTSTART;TZID=America/Kentucky/Monticello:20270110T160000
+DTEND;TZID=America/Kentucky/Monticello:20270110T200000
+SUMMARY:TCG Challenge @ VIDEO GAME TRADER LLC
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-008686/">League Challenge @ VIDEO GAME TRADER LLC</a>
+LOCATION:1350 BUFORD HWY NE, BUFORD, GA 30518, USA, , Buford/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-008686/
+END:VEVENT
+BEGIN:VEVENT
 UID:3345d050-f8e2-4ac5-92f9-8a52ac898ad8
 DTSTAMP:20270110T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270110T130000

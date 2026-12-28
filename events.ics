@@ -402,6 +402,16 @@ LOCATION:2537 REDMOND CIR, ROME, GA 30165, USA, , Rome/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001167/
 END:VEVENT
 BEGIN:VEVENT
+UID:25ec1b72-e251-41a6-90a6-28b73ccd2a14
+DTSTAMP:20270110T133000
+DTSTART;TZID=America/Kentucky/Monticello:20270110T133000
+DTEND;TZID=America/Kentucky/Monticello:20270110T173000
+SUMMARY:TCG Cup @ ABX COMICS AND GAMES
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-008936/">League Cup @ ABX COMICS AND GAMES</a>
+LOCATION:280 S BELAIR RD SUITE 5+6, MARTINEZ, GA 30907, US, , Columbia County/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-008936/
+END:VEVENT
+BEGIN:VEVENT
 UID:2cf0ae24-fca2-4e9e-ab62-6c92bf0839e9
 DTSTAMP:20270110T160000
 DTSTART;TZID=America/Kentucky/Monticello:20270110T160000
@@ -552,6 +562,16 @@ LOCATION:116 SCRUBBY BLUFF RD SUITE A, KINGSLAND, GA 31548, USA, , Kingsland/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001031/
 END:VEVENT
 BEGIN:VEVENT
+UID:810962ba-3025-46a9-a826-d7599afdd64d
+DTSTAMP:20270116T163000
+DTSTART;TZID=America/Kentucky/Monticello:20270116T163000
+DTEND;TZID=America/Kentucky/Monticello:20270116T203000
+SUMMARY:TCG Cup @ BATTLE CITY GAMES LLC
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009051/">League Cup @ BATTLE CITY GAMES LLC</a>
+LOCATION:609 N CHURCH ST B, THOMASTON, GA 30286, USA, , Thomaston/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009051/
+END:VEVENT
+BEGIN:VEVENT
 UID:d784f9cd-3703-40dc-a72a-47692e450b12
 DTSTAMP:20270116T120000
 DTSTART;TZID=America/Kentucky/Monticello:20270116T120000
@@ -660,6 +680,16 @@ SUMMARY:TCG Cup @ THE SPORTS SHACK
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003954/">League Cup @ THE SPORTS SHACK</a>
 LOCATION:4977 LANIER ISLANDS PKWY #107, BUFORD, GA 30518, USA, , Buford/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003954/
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a229ed-3327-44d0-b0ff-14e815430817
+DTSTAMP:20270123T163000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T163000
+DTEND;TZID=America/Kentucky/Monticello:20270123T203000
+SUMMARY:TCG Challenge @ BATTLE CITY GAMES LLC
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009052/">League Challenge @ BATTLE CITY GAMES LLC</a>
+LOCATION:609 N CHURCH ST B, THOMASTON, GA 30286, USA, , Thomaston/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009052/
 END:VEVENT
 BEGIN:VEVENT
 UID:37ee242a-6a98-43e8-b5e8-14d293ec2dd3
@@ -902,6 +932,16 @@ LOCATION:1108 US-80 SUITE 300, POOLER, GA 31322, US, , Pooler/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002938/
 END:VEVENT
 BEGIN:VEVENT
+UID:e55fd3b7-784f-4fc6-8532-3dc48b5e8fd3
+DTSTAMP:20270207T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270207T120000
+DTEND;TZID=America/Kentucky/Monticello:20270207T160000
+SUMMARY:TCG Cup @ LEVEL UP ATHENS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005644/">League Cup @ LEVEL UP ATHENS</a>
+LOCATION:8851 MACON HWY, ATHENS, GA 30606, US, , Athens/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005644/
+END:VEVENT
+BEGIN:VEVENT
 UID:ea3a024e-0b5d-4022-85d8-5e9ed5f6abb2
 DTSTAMP:20270207T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270207T130000
@@ -1000,6 +1040,16 @@ SUMMARY:TCG Cup @ DABBERS GAMING CAFE SANDY SPRINGS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004260/">League Cup @ DABBERS GAMING CAFE SANDY SPRINGS</a>
 LOCATION:8610 ROSWELL RD NE #900, SANDY SPRINGS, GA 30350, USA, , Sandy Springs/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-004260/
+END:VEVENT
+BEGIN:VEVENT
+UID:6d4a3bd4-3933-48f0-a1a4-c82fd6f418ca
+DTSTAMP:20270213T163000
+DTSTART;TZID=America/Kentucky/Monticello:20270213T163000
+DTEND;TZID=America/Kentucky/Monticello:20270213T203000
+SUMMARY:TCG Challenge @ BATTLE CITY GAMES LLC
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005681/">League Challenge @ BATTLE CITY GAMES LLC</a>
+LOCATION:609 N CHURCH ST B, THOMASTON, GA 30286, USA, , Thomaston/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005681/
 END:VEVENT
 BEGIN:VEVENT
 UID:83b0839b-a5f0-41e3-8dba-5a97b985a9b9

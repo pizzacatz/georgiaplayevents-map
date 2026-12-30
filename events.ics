@@ -2,46 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hacksw/handcal//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:2b4c3f24-3686-4dad-a967-0eb19e2dd9c5
-DTSTAMP:20261227T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261227T120000
-DTEND;TZID=America/Kentucky/Monticello:20261227T160000
-SUMMARY:TCG Challenge @ DAVE'S SPORTS CARDS
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-023556/">League Challenge @ DAVE'S SPORTS CARDS</a>
-LOCATION:900 MANSELL RD STE 3, ROSWELL, GA 30076, US, , Roswell/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-023556/
-END:VEVENT
-BEGIN:VEVENT
-UID:58bcf87a-a056-4498-bf01-f26f058f55d9
-DTSTAMP:20261227T130000
-DTSTART;TZID=America/Kentucky/Monticello:20261227T130000
-DTEND;TZID=America/Kentucky/Monticello:20261227T170000
-SUMMARY:TCG Challenge @ MINTED TCG - DACULA
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/">League Challenge @ MINTED TCG - DACULA</a>
-LOCATION:3685 BRASELTON HWY, DACULA, GA 30019, USA, , Dacula/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-016985/
-END:VEVENT
-BEGIN:VEVENT
-UID:aa9315d3-8ff8-45d2-871f-28ae3e02fdc1
-DTSTAMP:20261227T120000
-DTSTART;TZID=America/Kentucky/Monticello:20261227T120000
-DTEND;TZID=America/Kentucky/Monticello:20261227T160000
-SUMMARY:TCG Challenge @ KRAVE CARDZ
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006176/">League Challenge @ KRAVE CARDZ</a>
-LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-006176/
-END:VEVENT
-BEGIN:VEVENT
-UID:de6fb9cd-27e7-4cb2-9772-d7e5a9e665f7
-DTSTAMP:20261227T140000
-DTSTART;TZID=America/Kentucky/Monticello:20261227T140000
-DTEND;TZID=America/Kentucky/Monticello:20261227T180000
-SUMMARY:TCG Challenge @ LEVEL UP ATHENS
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022299/">League Challenge @ LEVEL UP ATHENS</a>
-LOCATION:8851 MACON HWY, ATHENS, GA 30606, US, , Athens/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-022299/
-END:VEVENT
-BEGIN:VEVENT
 UID:0a19becb-14ce-46ff-8d0e-2ae1e8f847a8
 DTSTAMP:20261229T190000
 DTSTART;TZID=America/Kentucky/Monticello:20261229T190000
@@ -342,6 +302,16 @@ LOCATION:265 HWY 53, CALHOUN, GA 30701, US, , Calhoun/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-001105/
 END:VEVENT
 BEGIN:VEVENT
+UID:0014b6bc-e787-41a3-986d-123069e25849
+DTSTAMP:20270110T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270110T130000
+DTEND;TZID=America/Kentucky/Monticello:20270110T170000
+SUMMARY:TCG Challenge @ HAWK'S NEST GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000859/">League Challenge @ HAWK'S NEST GAMING</a>
+LOCATION:6721 BELLS FERRY RD D104, WOODSTOCK, GA 30189, USA, , Cherokee County/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000859/
+END:VEVENT
+BEGIN:VEVENT
 UID:0a786d33-de1f-426d-b7a3-37ec0c70d9ff
 DTSTAMP:20270110T120000
 DTSTART;TZID=America/Kentucky/Monticello:20270110T120000
@@ -532,6 +502,16 @@ LOCATION:3076 RIVERSIDE DR, MACON, GA 31210, US, , Macon/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003711/
 END:VEVENT
 BEGIN:VEVENT
+UID:1b619567-cb67-49da-a44b-21640fcde005
+DTSTAMP:20270116T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270116T120000
+DTEND;TZID=America/Kentucky/Monticello:20270116T160000
+SUMMARY:TCG Challenge @ KRAVE CARDZ
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011732/">League Challenge @ KRAVE CARDZ</a>
+LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011732/
+END:VEVENT
+BEGIN:VEVENT
 UID:6622f8bc-8d95-48f2-991a-0041dac381a3
 DTSTAMP:20270116T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270116T130000
@@ -562,14 +542,14 @@ LOCATION:1005 BRENTWOOD PKWY 109, STOCKBRIDGE, GA 30281, US, , Stockbridge/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-004314/
 END:VEVENT
 BEGIN:VEVENT
-UID:0014b6bc-e787-41a3-986d-123069e25849
-DTSTAMP:20270117T130000
-DTSTART;TZID=America/Kentucky/Monticello:20270117T130000
-DTEND;TZID=America/Kentucky/Monticello:20270117T170000
-SUMMARY:TCG Challenge @ HAWK'S NEST GAMING
-DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000859/">League Challenge @ HAWK'S NEST GAMING</a>
-LOCATION:6721 BELLS FERRY RD D104, WOODSTOCK, GA 30189, USA, , Cherokee County/US
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-000859/
+UID:f5b5cc70-533f-4aa8-9015-4b089f8a6770
+DTSTAMP:20270117T180000
+DTSTART;TZID=America/Kentucky/Monticello:20270117T180000
+DTEND;TZID=America/Kentucky/Monticello:20270117T220000
+SUMMARY:TCG Challenge @ XP STORE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011660/">League Challenge @ XP STORE</a>
+LOCATION:6360 SPOUT SPRINGS RD STE A, FLOWERY BRANCH, GA 30542, USA, , Flowery Branch/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011660/
 END:VEVENT
 BEGIN:VEVENT
 UID:55c4e650-437c-4047-a515-1ccca22e894a
@@ -642,6 +622,26 @@ LOCATION:3650 SATELLITE BLVD, DULUTH, GA 30096, US, , Duluth/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003439/
 END:VEVENT
 BEGIN:VEVENT
+UID:21a9cad1-cb95-46c3-9a89-6747b6244724
+DTSTAMP:20270123T180000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T180000
+DTEND;TZID=America/Kentucky/Monticello:20270123T220000
+SUMMARY:TCG Pre Release @ YOU WANNA SMASH
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011166/">Pre Release @ YOU WANNA SMASH</a>
+LOCATION:4800 LAWRENCEVILLE HWY, LILBURN, GA 30047, US, , Lilburn/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011166/
+END:VEVENT
+BEGIN:VEVENT
+UID:364df696-d387-4e02-9f22-62b39e444eee
+DTSTAMP:20270123T103000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T103000
+DTEND;TZID=America/Kentucky/Monticello:20270123T143000
+SUMMARY:TCG Pre Release @ TOP DOG COMICS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-010067/">Pre Release @ TOP DOG COMICS</a>
+LOCATION:4480 COLUMBIA RD SUITE 3, MARTINEZ, GA 30907, USA, , Augusta/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-010067/
+END:VEVENT
+BEGIN:VEVENT
 UID:426b8247-8020-4640-bf00-bda33f02930b
 DTSTAMP:20270123T000000
 DTSTART;TZID=America/Kentucky/Monticello:20270123T000000
@@ -650,6 +650,26 @@ SUMMARY:TCG Pre Release @ VIDEO GAME TRADER LLC
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009774/">Pre Release @ VIDEO GAME TRADER LLC</a>
 LOCATION:1350 BUFORD HWY NE, BUFORD, GA 30518, USA, , Buford/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009774/
+END:VEVENT
+BEGIN:VEVENT
+UID:514e7120-aba6-44d5-9eca-9484f8a552d1
+DTSTAMP:20270123T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T140000
+DTEND;TZID=America/Kentucky/Monticello:20270123T180000
+SUMMARY:TCG Pre Release @ LEGENDARY PHOENIX GAMES
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011359/">Pre Release @ LEGENDARY PHOENIX GAMES</a>
+LOCATION:108 S COMMERCE ST, HINESVILLE, GA 31313, US, , Hinesville/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011359/
+END:VEVENT
+BEGIN:VEVENT
+UID:57069869-8435-4944-80a3-fe11e088d6a5
+DTSTAMP:20270123T110000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T110000
+DTEND;TZID=America/Kentucky/Monticello:20270123T150000
+SUMMARY:TCG Pre Release @ GIANT SPORTS CARDS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011037/">Pre Release @ GIANT SPORTS CARDS</a>
+LOCATION:5530 WINDWARD PKWY STE 110E, ALPHARETTA, GA 30004, USA, , Alpharetta/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011037/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b1eabab-4fd8-4e57-bca9-315fda2a2973
@@ -702,6 +722,16 @@ LOCATION:2726 LEDO RD STE 9, ALBANY, GA 31707, US, , Albany/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003961/
 END:VEVENT
 BEGIN:VEVENT
+UID:ca93e380-a04a-4d8f-92f6-43da7bbd8ad6
+DTSTAMP:20270123T000000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T000000
+DTEND;TZID=America/Kentucky/Monticello:20270123T040000
+SUMMARY:TCG Pre Release @ VIDEO GAME TRADER
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-010972/">Pre Release @ VIDEO GAME TRADER</a>
+LOCATION:1350 BUFORD HWY NE, BUFORD, GA 30518, USA, , Buford/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-010972/
+END:VEVENT
+BEGIN:VEVENT
 UID:db61c69a-834d-43c4-a474-f5e52847213c
 DTSTAMP:20270123T120000
 DTSTART;TZID=America/Kentucky/Monticello:20270123T120000
@@ -712,6 +742,16 @@ LOCATION:4977 LANIER ISLANDS PKWY #107, BUFORD, GA 30518, USA, , Buford/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003954/
 END:VEVENT
 BEGIN:VEVENT
+UID:e6942805-fb8f-4bc4-b499-7c2b31d6be82
+DTSTAMP:20270123T150000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T150000
+DTEND;TZID=America/Kentucky/Monticello:20270123T190000
+SUMMARY:TCG Pre Release @ GIANT SPORTS GAINESVILLE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011046/">Pre Release @ GIANT SPORTS GAINESVILLE</a>
+LOCATION:819 OAK ST, GAINESVILLE, GA 30501, USA, , Gainesville/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011046/
+END:VEVENT
+BEGIN:VEVENT
 UID:f1e11a79-e8e8-4e44-b68d-563aab432267
 DTSTAMP:20270123T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270123T130000
@@ -720,6 +760,16 @@ SUMMARY:TCG Pre Release @ WOLCOW GAMING
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009423/">Pre Release @ WOLCOW GAMING</a>
 LOCATION:800 N MAIN ST SUITE 210, ALPHARETTA, GA 30009, USA, , Alpharetta/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009423/
+END:VEVENT
+BEGIN:VEVENT
+UID:f28fe515-ab6b-4389-91d9-dff78e82c54a
+DTSTAMP:20270123T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T120000
+DTEND;TZID=America/Kentucky/Monticello:20270123T160000
+SUMMARY:TCG Pre Release @ KAPOW COMICS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011785/">Pre Release @ KAPOW COMICS</a>
+LOCATION:540 LAKE CENTER PKWY SUITE 108, CUMMING, GA 30040, USA, , Cumming/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011785/
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a229ed-3327-44d0-b0ff-14e815430817
@@ -772,6 +822,16 @@ LOCATION:2752 E PONCE DE LEON AVE B, DECATUR, GA 30030, USA, , Scottdale/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009811/
 END:VEVENT
 BEGIN:VEVENT
+UID:69390157-71da-4795-8d3c-804fea8df795
+DTSTAMP:20270124T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270124T130000
+DTEND;TZID=America/Kentucky/Monticello:20270124T170000
+SUMMARY:TCG Pre Release @ HAWK'S NEST GAMING
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011906/">Pre Release @ HAWK'S NEST GAMING</a>
+LOCATION:6721 BELLS FERRY RD D104, WOODSTOCK, GA 30189, USA, , Cherokee County/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011906/
+END:VEVENT
+BEGIN:VEVENT
 UID:82e2e246-39dc-42ff-86d1-1f2e1cb9305a
 DTSTAMP:20270124T120000
 DTSTART;TZID=America/Kentucky/Monticello:20270124T120000
@@ -782,6 +842,26 @@ LOCATION:3333 BUFORD DR VB07, BUFORD, GA 30519, USA, , Gwinnett County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-007845/
 END:VEVENT
 BEGIN:VEVENT
+UID:ec064615-59b0-48c4-859b-b86bfaeebf8c
+DTSTAMP:20270124T160000
+DTSTART;TZID=America/Kentucky/Monticello:20270124T160000
+DTEND;TZID=America/Kentucky/Monticello:20270124T200000
+SUMMARY:TCG Cup @ XP STORE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011680/">League Cup @ XP STORE</a>
+LOCATION:6360 SPOUT SPRINGS RD STE A, FLOWERY BRANCH, GA 30542, USA, , Flowery Branch/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011680/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0d1b3a-bcd8-4daa-994f-38c465d6fb1d
+DTSTAMP:20270124T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270124T120000
+DTEND;TZID=America/Kentucky/Monticello:20270124T160000
+SUMMARY:TCG Pre Release @ SUGARLOAF MILLS VIDEO GAME TRADER #2
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011002/">Pre Release @ SUGARLOAF MILLS VIDEO GAME TRADER #2</a>
+LOCATION:5900 SUGARLOAF PKWY #431, LAWRENCEVILLE, GA 30043, USA, , Gwinnett County/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011002/
+END:VEVENT
+BEGIN:VEVENT
 UID:07fe3a96-ca75-4f84-8a06-7157755ca57b
 DTSTAMP:20270125T183000
 DTSTART;TZID=America/Kentucky/Monticello:20270125T183000
@@ -790,6 +870,16 @@ SUMMARY:TCG Challenge @ DABBERS GAMING CAFE SANDY SPRINGS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009834/">League Challenge @ DABBERS GAMING CAFE SANDY SPRINGS</a>
 LOCATION:8610 ROSWELL RD NE #900, SANDY SPRINGS, GA 30350, USA, , Sandy Springs/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-009834/
+END:VEVENT
+BEGIN:VEVENT
+UID:1a6b2cc8-b6d3-4c2d-8c86-9ca04be22af0
+DTSTAMP:20270126T173000
+DTSTART;TZID=America/Kentucky/Monticello:20270126T173000
+DTEND;TZID=America/Kentucky/Monticello:20270126T213000
+SUMMARY:TCG Pre Release @ YATAI CARD CORNER
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012026/">Pre Release @ YATAI CARD CORNER</a>
+LOCATION:10 BARNARD ST, SAVANNAH, GA 31401, USA, , Savannah/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012026/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b06fa05-db56-4c0f-bfec-fdd96d487399
@@ -822,6 +912,26 @@ LOCATION:3836 WASHINGTON RD #9, AUGUSTA, GA 30907, USA, , Columbia County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005246/
 END:VEVENT
 BEGIN:VEVENT
+UID:18c95518-2a6c-42a0-aa68-74c453c53003
+DTSTAMP:20270128T180000
+DTSTART;TZID=America/Kentucky/Monticello:20270128T180000
+DTEND;TZID=America/Kentucky/Monticello:20270128T220000
+SUMMARY:TCG Pre Release @ XP STORE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011703/">Pre Release @ XP STORE</a>
+LOCATION:6360 SPOUT SPRINGS RD STE A, FLOWERY BRANCH, GA 30542, USA, , Flowery Branch/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011703/
+END:VEVENT
+BEGIN:VEVENT
+UID:243dde3b-bd04-4172-85f7-c00215287897
+DTSTAMP:20270128T150000
+DTSTART;TZID=America/Kentucky/Monticello:20270128T150000
+DTEND;TZID=America/Kentucky/Monticello:20270128T190000
+SUMMARY:TCG Pre Release @ XP STORE
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011687/">Pre Release @ XP STORE</a>
+LOCATION:6360 SPOUT SPRINGS RD STE A, FLOWERY BRANCH, GA 30542, USA, , Flowery Branch/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011687/
+END:VEVENT
+BEGIN:VEVENT
 UID:a2370460-eace-4d25-a460-b4bf000760c9
 DTSTAMP:20270128T173000
 DTSTART;TZID=America/Kentucky/Monticello:20270128T173000
@@ -840,6 +950,16 @@ SUMMARY:GO Challenge @ THE WASTELAND GAMING
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003441/">League Challenge @ THE WASTELAND GAMING</a>
 LOCATION:3650 SATELLITE BLVD, DULUTH, GA 30096, US, , Duluth/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003441/
+END:VEVENT
+BEGIN:VEVENT
+UID:e9d0a2fb-45bd-4183-a876-248cd800a35e
+DTSTAMP:20270129T180000
+DTSTART;TZID=America/Kentucky/Monticello:20270129T180000
+DTEND;TZID=America/Kentucky/Monticello:20270129T220000
+SUMMARY:TCG Pre Release @ KRAVE CARDZ
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011678/">Pre Release @ KRAVE CARDZ</a>
+LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011678/
 END:VEVENT
 BEGIN:VEVENT
 UID:10974dbd-4958-463b-80ce-26d2750a7ad4
@@ -872,6 +992,16 @@ LOCATION:451 W BANKHEAD HWY #119, VILLA RICA, GA 30180, USA, , Villa Rica/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003155/
 END:VEVENT
 BEGIN:VEVENT
+UID:6f069c2f-b646-4f17-a9b3-457623493904
+DTSTAMP:20270130T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270130T140000
+DTEND;TZID=America/Kentucky/Monticello:20270130T180000
+SUMMARY:TCG Pre Release @ THE BATTLEGROUNDS GAMES AND COMICS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011811/">Pre Release @ THE BATTLEGROUNDS GAMES AND COMICS</a>
+LOCATION:2708 AIRPORT RD SUITE 1, DALTON, GA 30721, US, , Dalton/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011811/
+END:VEVENT
+BEGIN:VEVENT
 UID:857811d0-c3e5-4ec6-b85d-2da6e62af6f9
 DTSTAMP:20270130T140000
 DTSTART;TZID=America/Kentucky/Monticello:20270130T140000
@@ -880,6 +1010,16 @@ SUMMARY:TCG Cup @ THE COOL PLACE ALBANY
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-002114/">League Cup @ THE COOL PLACE ALBANY</a>
 LOCATION:2601 DAWSON RD D23, ALBANY, GA 31707, USA, , Albany/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-002114/
+END:VEVENT
+BEGIN:VEVENT
+UID:a7c8bc7b-32ed-4c81-9f2b-95a87395a70b
+DTSTAMP:20270130T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270130T120000
+DTEND;TZID=America/Kentucky/Monticello:20270130T160000
+SUMMARY:TCG Pre Release @ KAPOW COMICS
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011791/">Pre Release @ KAPOW COMICS</a>
+LOCATION:540 LAKE CENTER PKWY SUITE 108, CUMMING, GA 30040, USA, , Cumming/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011791/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e87722c-edad-41b1-8e0b-186d3a14f7cf
@@ -1302,6 +1442,16 @@ LOCATION:561 JONESBORO RD, MCDONOUGH, GA 30253, USA, , Henry County/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002804/
 END:VEVENT
 BEGIN:VEVENT
+UID:970475c0-994d-4308-a66c-d5ed9b73dbaf
+DTSTAMP:20270220T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270220T120000
+DTEND;TZID=America/Kentucky/Monticello:20270220T160000
+SUMMARY:TCG Challenge @ KRAVE CARDZ
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005897/">League Challenge @ KRAVE CARDZ</a>
+LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005897/
+END:VEVENT
+BEGIN:VEVENT
 UID:ef8cac21-dc14-41ba-bcbe-a574dd5199d7
 DTSTAMP:20270220T130000
 DTSTART;TZID=America/Kentucky/Monticello:20270220T130000
@@ -1480,6 +1630,16 @@ SUMMARY:TCG Cup @ SAVANNAH LION GAMES
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002939/">League Cup @ SAVANNAH LION GAMES</a>
 LOCATION:1108 US-80 SUITE 300, POOLER, GA 31322, US, , Pooler/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-002939/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ab602e-988c-47f4-844b-0a26b131a98a
+DTSTAMP:20270228T110000
+DTSTART;TZID=America/Kentucky/Monticello:20270228T110000
+DTEND;TZID=America/Kentucky/Monticello:20270228T150000
+SUMMARY:TCG Cup @ KRAVE CARDZ
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005894/">League Cup @ KRAVE CARDZ</a>
+LOCATION:106 REMCO SHOPS LN, RINGGOLD, GA 30736, USA, , Ringgold/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-005894/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7b8e33-1537-4278-8bd2-b6a4fe2164d3

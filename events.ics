@@ -373,9 +373,9 @@ URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-
 END:VEVENT
 BEGIN:VEVENT
 UID:5292b82f-1e22-4a5a-acd4-4b7f911738fd
-DTSTAMP:20270110T130000
-DTSTART;TZID=America/Kentucky/Monticello:20270110T130000
-DTEND;TZID=America/Kentucky/Monticello:20270110T170000
+DTSTAMP:20270110T120000
+DTSTART;TZID=America/Kentucky/Monticello:20270110T120000
+DTEND;TZID=America/Kentucky/Monticello:20270110T160000
 SUMMARY:TCG Challenge @ MINTED TCG - DACULA
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-005976/">League Challenge @ MINTED TCG - DACULA</a>
 LOCATION:3685 BRASELTON HWY, DACULA, GA 30019, USA, , Dacula/US
@@ -592,6 +592,16 @@ LOCATION:7400 SPOUT SPRINGS RD STE 205, FLOWERY BRANCH, GA 30542, US, , Braselto
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-002037/
 END:VEVENT
 BEGIN:VEVENT
+UID:b661dc26-e299-4e1c-8b61-dbf667b0e047
+DTSTAMP:20270120T180000
+DTSTART;TZID=America/Kentucky/Monticello:20270120T180000
+DTEND;TZID=America/Kentucky/Monticello:20270120T220000
+SUMMARY:TCG Challenge @ ATLANTATCG
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-013018/">League Challenge @ ATLANTATCG</a>
+LOCATION:626 HOLCOMB BRIDGE RD UNIT 600, ROSWELL, GA 30076, USA, , Roswell/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-013018/
+END:VEVENT
+BEGIN:VEVENT
 UID:d5517e32-6395-420c-9b1c-de68bc2a3548
 DTSTAMP:20270120T193000
 DTSTART;TZID=America/Kentucky/Monticello:20270120T193000
@@ -620,6 +630,16 @@ SUMMARY:TCG Challenge @ THE WASTELAND GAMING
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003439/">League Challenge @ THE WASTELAND GAMING</a>
 LOCATION:3650 SATELLITE BLVD, DULUTH, GA 30096, US, , Duluth/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-003439/
+END:VEVENT
+BEGIN:VEVENT
+UID:1221f86f-a476-4686-8d0f-e555171b2dfa
+DTSTAMP:20270123T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T130000
+DTEND;TZID=America/Kentucky/Monticello:20270123T170000
+SUMMARY:TCG Pre Release @ OLYMPUS CARDS AND GAMES
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012918/">Pre Release @ OLYMPUS CARDS AND GAMES</a>
+LOCATION:451 W BANKHEAD HWY #119, VILLA RICA, GA 30180, USA, , Villa Rica/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012918/
 END:VEVENT
 BEGIN:VEVENT
 UID:21a9cad1-cb95-46c3-9a89-6747b6244724
@@ -670,6 +690,16 @@ SUMMARY:TCG Pre Release @ GIANT SPORTS CARDS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011037/">Pre Release @ GIANT SPORTS CARDS</a>
 LOCATION:5530 WINDWARD PKWY STE 110E, ALPHARETTA, GA 30004, USA, , Alpharetta/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-011037/
+END:VEVENT
+BEGIN:VEVENT
+UID:74df6da7-943f-4a3c-a679-b560b21382d6
+DTSTAMP:20270123T140000
+DTSTART;TZID=America/Kentucky/Monticello:20270123T140000
+DTEND;TZID=America/Kentucky/Monticello:20270123T180000
+SUMMARY:TCG Pre Release @ ROSE CITY TABLETOP
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012969/">Pre Release @ ROSE CITY TABLETOP</a>
+LOCATION:1210 E JACKSON ST STE E, THOMASVILLE, GA 31792, USA, , Thomasville/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012969/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b1eabab-4fd8-4e57-bca9-315fda2a2973
@@ -1100,6 +1130,16 @@ SUMMARY:TCG Challenge @ FAT PACKS
 DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-000898/">League Challenge @ FAT PACKS</a>
 LOCATION:4296 OLD SUWANEE RD STE 13, BUFORD, GA 30518, USA, , Sugar Hill/US
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-000898/
+END:VEVENT
+BEGIN:VEVENT
+UID:263d1af5-a01d-4b72-b7f7-d56c6d53084d
+DTSTAMP:20270206T130000
+DTSTART;TZID=America/Kentucky/Monticello:20270206T130000
+DTEND;TZID=America/Kentucky/Monticello:20270206T170000
+SUMMARY:TCG Cup @ ROSE CITY TABLETOP
+DESCRIPTION:<a href="https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-006037/">League Cup @ ROSE CITY TABLETOP</a>
+LOCATION:1210 E JACKSON ST STE E, THOMASVILLE, GA 31792, USA, , Thomasville/US
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-006037/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a202f28-5f8b-4f31-872d-715da9893f6d
